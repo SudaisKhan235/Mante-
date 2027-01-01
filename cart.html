@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Review the Golden Mangoes demo item in your Manté cart.">
+  <title>Your Cart | Manté Fresh Fruits</title>
+  <link rel="icon" href="./images/favicon.ico" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body class="cart-page">
+  <header>
+    <a href="./index.html#home" class="logo"><img src="./images/logo.png" alt="Manté"></a>
+    <nav class="desktop-nav" aria-label="Main navigation"><a href="./index.html#home">Home</a><a href="./about.html">About</a><a href="./gallery.html">Gallery</a><a href="./contact.html">Contact</a></nav>
+    <div class="icons">
+      <a href="./cart.html" aria-label="Cart, 1 item" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h3l3 11h9l3-8H7"/><circle cx="10" cy="20" r="1"/><circle cx="17" cy="20" r="1"/></svg><sup>1</sup></a>
+      <details>
+        <summary aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary>
+        <nav><a href="./index.html#home">Home</a><a href="./about.html">About</a><a href="./gallery.html">Gallery</a><a href="./contact.html">Contact</a></nav>
+      </details>
+    </div>
+  </header>
+
+  <main>
+    <section class="cart-content" aria-label="Cart contents">
+      <article class="cart-item">
+        <img src="./images/gallery-mangoes.jpg" alt="Ripe red and yellow mangoes">
+        <div class="cart-item-details">
+          <p class="cart-item-category">SEASONAL TROPICAL FAVORITE</p>
+          <h2>Golden mangoes</h2>
+          <p>Fragrant, tender, and full of sunshine. A delicious fresh snack or a bright addition to your fruit bowl.</p>
+          <p class="cart-item-quantity">Quantity <strong>1</strong></p>
+          <p class="cart-item-price"><span>Price</span><strong>150 PKR</strong></p>
+          <a href="./product.html">View mango details</a>
+        </div>
+      </article>
+
+      <aside class="cart-summary" aria-labelledby="cart-summary-title">
+        <p class="about-eyebrow">YOUR CART</p>
+        <h2 id="cart-summary-title">Order summary</h2>
+        <p class="cart-summary-line"><span>Items</span><strong>1</strong></p>
+        <p class="cart-summary-line"><span>Subtotal</span><strong>150 PKR</strong></p>
+        <p class="cart-summary-line cart-summary-total"><span>Total</span><strong>150 PKR</strong></p>
+        <p class="cart-demo-note">Sample order: 1 Golden mangoes. Payment is not processed on this demo site.</p>
+        <a class="btn checkout-button" href="./checkout.html">Proceed to checkout</a>
+        <a class="btn" href="./gallery.html">Continue shopping</a>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <svg class="section-wave footer-wave" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true">
+      <path class="wave-fill" d="M0 62C160 39 280 52 450 70S800 73 970 61 1280 73 1440 55V100H0Z"/>
+    </svg>
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="footer-logo" href="./index.html#home"><img src="./images/logo.png" alt="Manté"></a>
+        <p>Bringing the freshest organic fruits from sustainable farms straight to your doorstep.</p>
+      </div>
+      <div class="footer-column">
+        <h2>Quick Links</h2>
+        <a href="./index.html#home">Home</a>
+        <a href="./gallery.html">Shop Fruits</a>
+        <a href="./about.html">About Us</a>
+        <a href="./contact.html">Contact Us</a>
+        <a href="./about.html#sustainability">Sustainability</a>
+      </div>
+      <div class="footer-column">
+        <h2>Categories</h2>
+        <a href="./gallery.html#apples">Apples</a>
+        <a href="./gallery.html#citrus">Citrus Fruits</a>
+        <a href="./gallery.html#mangoes">Tropical Fruits</a>
+        <a href="./gallery.html#strawberries">Berries</a>
+        <a href="./gallery.html">Seasonal Favorites</a>
+      </div>
+      <div class="footer-newsletter">
+        <h2>Join Our Newsletter</h2>
+        <p>Get 10% off your next order</p>
+        <form class="newsletter-form" action="mailto:hello@mante.example?subject=Newsletter%20subscription" method="post" enctype="text/plain">
+          <label class="visually-hidden" for="newsletter-email">Email address</label>
+          <input id="newsletter-email" type="email" name="Email" placeholder="Enter email address" required>
+          <button type="submit">Subscribe</button>
+        </form>
+        <p class="footer-contact"><a href="mailto:hello@mante.example">hello@mante.example</a> · Peshawar, Pakistan</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Manté. All rights reserved. <span>· Privacy Policy · Terms of Service</span></p>
+    </div>
+  </footer>
+</body>
+</html>
